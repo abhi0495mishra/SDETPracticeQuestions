@@ -1,0 +1,6 @@
+Check Anagrams
+Check Palindrome
+Count occurance of Characters in the String
+Reverse String
+Reverse Each Character in String without changing order
+Find longest sub string
